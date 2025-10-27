@@ -1,1 +1,25 @@
-(random_script_wzj0z912wz.py and sqlite_script.py are source code files, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Logs
+*.log
+
+# Perl-specific
+*.pl~
+
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+```
