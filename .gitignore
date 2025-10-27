@@ -1,1 +1,14 @@
-(random_script_wzj0z912wz.py and sqlite_script.py are source code files, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Temp files
+*.tmp
+*.temp
+tmp.*
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
