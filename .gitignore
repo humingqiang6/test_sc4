@@ -1,27 +1,3 @@
-```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
-*.out
+(binary_classifier_model.py, generate_binary_classifier.py, j9kmm4xn1xhu.py are all source code files, and no build artifacts, dependencies, or temporary files are present in the changes)
 
-# Dependencies
-.mltbx/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# MATLAB specific
-*.fig
-*.mat
-*.m~
-```
+(empty — output nothing)
