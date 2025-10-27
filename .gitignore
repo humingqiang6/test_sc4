@@ -1,20 +1,32 @@
-```gitignore
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+```rust
+# Compiled and build artifacts
+*.rs.bk
+*.rlib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Dependencies
+target/
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
+# Editors
+.vscode/
+.idea/
 *.swp
-*~
+*.swo
+
+# Rust-specific
+Cargo.lock
 ```
