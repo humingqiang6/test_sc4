@@ -1,3 +1,26 @@
-(binary_classifier_model.py, generate_binary_classifier.py, j9kmm4xn1xhu.py are all source code files, and no build artifacts, dependencies, or temporary files are present in the changes)
+```
+# PHP compiled files
+*.php~
 
-(empty — output nothing)
+# Temporary files
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
