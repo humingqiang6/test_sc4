@@ -1,31 +1,53 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
+pip-log.txt
+pipenv/
+.Python
+*.egg-info/
+.eggs/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Database files
-*.db
-*.sqlite
-*.sqlite3
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Logs
-*.log
+# Coverage
+.coverage
+coverage/
+htmlcov/
 
-# Temporary files
-*.tmp
-*.temp
-*~
-.#*
+# Testing
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Distribution
+dist/
+build/
+*.egg
+*.whl
+*.tar.gz
+*.zip
+
+# System
 .DS_Store
 Thumbs.db
-
-# Backup files
-*.bak
-*.backup
-*.old
-
-# PHP specific
-*.php~
-**/db_*.php
 ```
