@@ -1,8 +1,29 @@
 ```
-# Nim build artifacts
-*.nim.cfg
-*.nimble
-*.nims
-nimcache/
-.nimble/
+# PHP related
+*.php~
+*.php.bak
+*.php.swp
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS specific
+.DS_Store
+Thumbs.db
 ```
