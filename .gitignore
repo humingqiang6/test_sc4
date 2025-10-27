@@ -1,5 +1,27 @@
-(user-profile.component.ts is a source file, no build artifacts, dependencies, or temp files in the changes - output empty)
+```
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
 
-```ts
+# Dependencies
+.mltbx/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
+# Editors
+.vscode/
+.idea/
+
+# MATLAB specific
+*.fig
+*.mat
+*.m~
 ```
