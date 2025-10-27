@@ -1,16 +1,25 @@
 ```
-# Environment files
+# Compiled files
+*.mex*
+*.o
+*.obj
+*.out
+
+# Dependencies
+octave-workspace
+*.mat
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
 *.env.*
-
-# Package files
-packages-microsoft-prod.deb
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
 ```
