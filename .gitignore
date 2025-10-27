@@ -1,42 +1,49 @@
-(redis_script_7mwkii.py and redis_set_kv_12345.py are Python source files, which should not be ignored)
+```
+# Compiled and build artifacts
+*.php~
 
-# Examples of building ignore files for a Python project
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-.git/
-.mypy_cache/
-.pytest_cache/
-.hypothesis/
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
+# Backup and swap files
+*.bak
 *.swp
 *.swo
+
+# Log files
+*.log
+
+# Temporary files
 *.tmp
-*.out
-node_modules/
+*~
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Cache directories
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build and distribution
 dist/
 build/
-target/
-.gradle/
+*.so
+*.dll
+*.exe
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -46,22 +53,4 @@ target/
 *.7z
 *.rar
 *.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-*.png
-*.jpg
-*.jpeg
-*.bmp
-*.gif
-*.webm
+```
