@@ -1,74 +1,31 @@
 ```
-# Web artifacts
-*.html
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Dependencies
-node_modules/
-__pycache__/
-.venv/
-venv/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
+# Database files
+*.db
+*.sqlite
+*.sqlite3
 
-# System files
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.#*
 .DS_Store
 Thumbs.db
 
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
+# Backup files
+*.bak
+*.backup
+*.old
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# PHP specific
+*.php~
+**/db_*.php
 ```
