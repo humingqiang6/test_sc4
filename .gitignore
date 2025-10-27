@@ -1,1 +1,26 @@
-Nothing needs to be added to .gitignore for this change list. The added file `sum_function_12345.bas` is a source code file that should be tracked in version control.
+```
+# Build artifacts
+zig-cache/
+*.o
+*.obj
+*.exe
+*.out
+
+# Dependencies
+zig-*/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
