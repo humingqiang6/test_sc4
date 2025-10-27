@@ -1,4 +1,82 @@
 ```
-# Compiled files
-*.cr
+# Configuration and deployment files
+*.yml
+*.yaml
+
+# Serverless framework
+.serverless/
+.sls/
+.serverless_plugins/
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/modules/
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.snyk
+.npm
+.npmrc
+package-lock.json
+yarn.lock
+.pnp.*
+.pnp.js
+webpack.config.js
+webpack.config.*
+webpack.local.config.*
+webpack.prod.config.*
+webpack.dev.config.*
+webpack.test.config.*
+webpack.base.config.*
+webpack.common.config.*
+webpack.parts.js
+webpack.parts.*
+webpack.config.babel.js
+webpack.config.babel.*
 ```
