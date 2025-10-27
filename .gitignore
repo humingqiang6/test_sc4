@@ -1,16 +1,4 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Package files
-packages-microsoft-prod.deb
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
-*.log
+# Compiled and build artifacts
+*.fs
 ```
