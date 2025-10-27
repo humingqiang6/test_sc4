@@ -1,3 +1,16 @@
-(binary_classifier_model.py, generate_binary_classifier.py, j9kmm4xn1xhu.py are all source code files, and no build artifacts, dependencies, or temporary files are present in the changes)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.asm
 
-(empty — output nothing)
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
