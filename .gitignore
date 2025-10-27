@@ -1,20 +1,3 @@
-```gitignore
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+(button-shadow-style-12847.css is a CSS file, which is a source code file, so it should not be added to .gitignore)
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*~
-```
+(empty — output nothing)
