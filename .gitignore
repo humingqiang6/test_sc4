@@ -1,5 +1,40 @@
-(user-profile.component.ts is a source file, no build artifacts, dependencies, or temp files in the changes - output empty)
+```haskell
+# Compiled and build artifacts
+*.o
+*.hi
+*.chi
+*.chs.h
+*.dyn_o
+*.p_o
+*.s
+*.hie
+*.dump-hi
+*.dump-boot
+*.aux
+*.log
+*.out
 
-```ts
+# Dependencies
+.cabal-sandbox/
+cabal-dev/
+dist/
+dist-newstyle/
+.direnv/
+.ghc.environment.*
 
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
