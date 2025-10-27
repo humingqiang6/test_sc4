@@ -1,4 +1,8 @@
 ```
-# Compiled and build artifacts
-*.r
+# Executables
+find_max
+
+# Temporary files
+*.tmp
+*.txt
 ```
