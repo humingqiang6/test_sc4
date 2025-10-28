@@ -1,3 +1,1 @@
-```
-*.r
-```
+Nothing to output - the change list contains only a source file (.f90) which should not be ignored.
