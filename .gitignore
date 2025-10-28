@@ -1,13 +1,23 @@
 ```
-# Compiled and build artifacts
-*.pl
+# System files
+Thumbs.db
+.DS_Store
 
-# Logs and temp files
-*.tmp
+# Logs
 *.log
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# PowerShell
+*.ps1
 ```
