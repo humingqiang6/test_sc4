@@ -1,8 +1,3 @@
 ```
-# R-specific files
-*.rds
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
+*.sql
 ```
