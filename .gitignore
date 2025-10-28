@@ -1,32 +1,27 @@
-```rust
+```
 # Compiled and build artifacts
-*.rs.bk
-*.rlib
-*.so
-*.dylib
-*.dll
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
 *.exe
 *.out
-
 # Dependencies
-target/
-vendor/
-
+_dune/
+.opam/
 # Logs and temp files
 *.log
 *.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
+*.swp
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Rust-specific
-Cargo.lock
+# OCaml specific
+*.annot
+*.spot
+*.spit
+*.cmt
+*.cmti
+*.merlin
 ```
