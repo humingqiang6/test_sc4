@@ -1,37 +1,15 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.out
-
-# Dependencies
-__pycache__/
-*.pyc
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
+dist/
+build/
+target/
+*.class
+*.jar
+*.war
 *.zip
 *.gz
 *.tar
@@ -54,4 +32,67 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+.julia/
+zig*/
+.jest/
+.nyc_output/
+coverage/
+htmlcov/
+.coverage
+.mypy_cache/
+.pytest_cache/
+.tox/
+.hypothesis/
+.eggs/
+*.egg-info/
+.gradle/
+.cargo/
+.packages/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+*.backup
+*~
+
+# Environment
+.env
+.env.local
+.env.*
+.envrc
+.env.backup
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+Icon?
+ehthumbs.db
+*.un~
+Session.vim
+.netrwhist
+*~
+.ccls-cache/
+.clangd/
+vscode-*/
+
+# System
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 ```
