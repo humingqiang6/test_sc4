@@ -1,7 +1,52 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-max_array_finder
+# Compiled files
+*.class
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+
+# Java specific
+target/
+.gradle/
+*.jar
+*.war
+*.ear
 ```
