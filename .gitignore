@@ -1,1 +1,4 @@
-Nothing should be ignored in this case. The added file 'login_form_kj83n.vue' is a source code file (Vue component) and does not fall into any of the categories that should be ignored according to the rules provided. It's a legitimate source file that should be tracked by Git.
+```
+# Compiled and build artifacts
+*.proto
+```
