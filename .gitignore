@@ -2,15 +2,11 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.mod
-*.smod
-*.pyc
-*.class
+*.out
 *.exe
 *.dll
 *.so
 *.a
-*.out
 
 # Dependencies
 node_modules/
@@ -28,6 +24,7 @@ target/
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
