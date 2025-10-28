@@ -1,3 +1,9 @@
-(filter_and_save.py is a source file, so no .gitignore rules needed)
+```
+# Temporary files from workflow generation
+*.yml.swp
+*.yaml.swp
+*.tmp
 
-Nothing to output.
+# Generated workflow files with timestamps
+.github/workflows/test-workflow-*.yml
+```
