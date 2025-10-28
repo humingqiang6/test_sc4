@@ -1,3 +1,4 @@
-(filter_and_save.py is a source file, so no .gitignore rules needed)
-
-Nothing to output.
+```
+# Compiled and build artifacts
+*.proto
+```
