@@ -1,1 +1,1 @@
-Nothing to ignore - the change list contains only a source code file (.hs) without any build artifacts, dependencies, or temporary files.
+Nothing to output - the change list contains only a source code file (.swift) and no build artifacts, dependencies, or temp files that need to be ignored.
