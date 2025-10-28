@@ -1,1 +1,8 @@
-Nothing to ignore - the change list contains only a source code file (.f90) without any build artifacts, dependencies, or temporary files.
+```
+# Temp files
+*.tmp
+temp_*
+
+# Configuration files that might contain sensitive data
+*.toml
+```
