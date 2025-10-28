@@ -1,3 +1,15 @@
-(random_script_ErSy.pl is a Perl script, word_freq.pl is a Perl script - these are source code files, not build artifacts, dependencies, or temporary files)
-
-(empty)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+# Dependencies
+target/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.vscode/
+.idea/
+```
