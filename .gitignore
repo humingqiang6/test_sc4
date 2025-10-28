@@ -1,1 +1,1 @@
-Nothing should be ignored since the added file is a Lua source file (.lua) which is a source code file and not a build artifact, dependency, or temporary file.
+Nothing to output - the change list contains only a source file (.sol) which should not be ignored.
