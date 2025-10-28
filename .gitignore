@@ -1,1 +1,5 @@
-(empty)
+```
+# Jenkins-related files
+*.log
+*.tmp
+```
