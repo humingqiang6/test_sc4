@@ -1,4 +1,8 @@
 ```
 # Compiled and build artifacts
-*.proto
+*.o
+*.obj
+*.out
+find_max
+result_*.txt
 ```
