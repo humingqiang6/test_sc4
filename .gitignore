@@ -1,6 +1,3 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.asm
-```
+(random_script_ErSy.pl is a Perl script, word_freq.pl is a Perl script - these are source code files, not build artifacts, dependencies, or temporary files)
+
+(empty)
