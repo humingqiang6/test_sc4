@@ -1,27 +1,9 @@
 ```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
-*.out
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Dependencies
-.mltbx/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# MATLAB specific
-*.fig
-*.mat
-*.m~
+# Configuration files that might contain sensitive data
+*.ini
 ```
