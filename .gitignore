@@ -1,1 +1,1 @@
-(random_script_wzj0z912wz.py and sqlite_script.py are source code files, and there are no build artifacts, dependencies, or temp files in the changes)
+(book.xml is a source/config file, not a build artifact or dependency, so no .gitignore rules needed)
