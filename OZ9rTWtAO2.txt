@@ -1,0 +1,6 @@
+Original numbers: [1; 5; 3; 9; 2; 8; 4; 7; 6; 10]
+Sum: 55
+Average: 5.50
+Max: 10
+Min: 1
+Squared values: [1; 25; 9; 81; 4; 64; 16; 49; 36; 100]
