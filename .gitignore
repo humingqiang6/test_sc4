@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.v
-```
+Nothing should be ignored since only Python source files (.py) were added.
