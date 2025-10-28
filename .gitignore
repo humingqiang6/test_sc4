@@ -1,1 +1,33 @@
-Nothing should be ignored in this case, as the added file is a source file (.html) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Configuration and playbook files
+*.yml
+*.yaml
+
+# Ansible specific
+*.retry
+*.log
+
+# Temporary and backup files
+*.tmp
+*~
+.swp
+.swo
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Coverage and test reports
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
