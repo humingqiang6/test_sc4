@@ -1,27 +1,27 @@
 ```
-# R-specific ignores
-.Rhistory
-.RData
-.Rproj.user/
-*.Rproj
-*.RData
-*.Rds
-*.rds
-*.Rout
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.venv/
+venv/
+env/
+.ENV
+
+# Logs
 *.log
-*.aux
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.tex.backup
-*.latexmain
-*cache/
-```
 
-Wait, let me reconsider - the changes are only R script files (.r), not build artifacts or dependencies. Following rule #6, if the change list contains only source files and no build artifacts, dependencies, or temp files, output nothing.
+# Temporary files
+*.tmp
+*.temp
+*~
+.swp
+.swo
 
-```
-
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
