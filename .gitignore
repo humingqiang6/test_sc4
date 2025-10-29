@@ -1,36 +1,44 @@
 ```
+# Test files
+*.test.*.js
+
 # Compiled and build artifacts
 *.pyc
 __pycache__/
 *.o
 *.obj
-*.out
+dist/
+build/
+
 # Dependencies
-.venv/
-venv/
 node_modules/
+venv/
+.venv/
+.npm/
+.yarn/
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
 # Environment
 .env
 .env.local
 *.env.*
+
 # Editors
 .vscode/
 .idea/
-# Coverage reports
+*.swp
+*.swo
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
-# Python specific
-*.pyo
-*.pyd
-.Python
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
 ```
