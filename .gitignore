@@ -1,3 +1,33 @@
-(random_test_name.txt, test_zxxu99k2.js, testedFunction.js are all source/config files and no build artifacts, dependencies, or temp files exist in the change list)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-(empty — output nothing)
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Go-specific
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.test
+*.prof
+cover.out
+```
