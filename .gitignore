@@ -1,1 +1,5 @@
-(matrix_mult_abc123.py is a source file, so no .gitignore rules needed)
+```
+# Temporary/query files
+"query_$(date*
+query_*.sql
+```
