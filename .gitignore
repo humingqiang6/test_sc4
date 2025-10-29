@@ -1,25 +1,15 @@
 ```
-node_modules/
+# Compiled and build artifacts
+*.class
+# Scala compiled files
+*.scala.bak
+*.sc.bak
+# Dependencies
+# Logs and temp files
 *.log
-.DS_Store
-Thumbs.db
-.env
-.env.local
-*.env.*
-.vscode/
-.idea/
 *.tmp
 *.swp
-coverage/
-htmlcov/
-.coverage
-dist/
-build/
-target/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.gradle/
+# Editors
+.vscode/
+.idea/
 ```
