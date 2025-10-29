@@ -1,8 +1,36 @@
-```
-# GraphQL files
-*.graphql
-
-# Common compressed files
+*.class
+*.pyc
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.local
+*.env.*
+coverage/
+htmlcov/
+.coverage
 *.zip
 *.gz
 *.tar
@@ -25,53 +53,3 @@
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-```
