@@ -1,25 +1,26 @@
 ```
+# Dependencies
 node_modules/
+
+# Logs and temp files
 *.log
-.DS_Store
-Thumbs.db
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 *.env.*
+
+# Editors
 .vscode/
 .idea/
-*.tmp
-*.swp
-coverage/
-htmlcov/
-.coverage
+
+# Build artifacts
 dist/
 build/
-target/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.gradle/
+*.js.map
+
+# Original rules preserved
+*.log
 ```
