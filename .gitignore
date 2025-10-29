@@ -1,27 +1,4 @@
 ```
-# Compiled and build artifacts
-*.cmi
-*.cmo
-*.cma
-*.cmx
-*.cmxa
-*.exe
-*.out
-# Dependencies
-_dune/
-.opam/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
-# OCaml specific
-*.annot
-*.spot
-*.spit
-*.cmt
-*.cmti
-*.merlin
+__pycache__/
+*.pyc
 ```
