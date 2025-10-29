@@ -1,12 +1,19 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.jar
+*.class
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+lib/
+.gradle/
+build/
+target/
 
 # Logs and temp files
 *.log
@@ -21,13 +28,16 @@ node_modules/
 # Editors
 .vscode/
 .idea/
+*.iml
+*.iws
+*.ipr
 
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
+# Kotlin/Gradle specific
+.gradle/
+build/
+*.class
+*.jar
+*.war
+*.ear
+.kotlin_metadata
 ```
