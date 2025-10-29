@@ -1,25 +1,37 @@
 ```
-node_modules/
+# Compiled and build artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+target/
+Cargo.lock
+
+# Logs and temp files
 *.log
-.DS_Store
-Thumbs.db
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
 .env
 .env.local
 *.env.*
-.vscode/
-.idea/
-*.tmp
-*.swp
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
-dist/
-build/
-target/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.gradle/
+
+# Rust-specific
+**/target/
+Cargo.lock
 ```
