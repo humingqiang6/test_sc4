@@ -1,20 +1,17 @@
 ```
-# Compiled and build artifacts
-*.ex
-*.pyc
-__pycache__/
-
-# Logs and temp files
-*.log
+# VBA specific ignores
+*.bas.bak
+*.bas~
+*~
 *.tmp
+
+# Editor/IDE files
 *.swp
+*.swo
+*.tmp
+.DS_Store
+Thumbs.db
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 ```
