@@ -1,5 +1,4 @@
 ```
-# SQL query files should not be ignored as they appear to be source code
-# No build artifacts, dependencies, or temp files detected in changes
-# Current .gitignore is empty and no new ignores needed
+# Compiled and build artifacts
+*.v
 ```
