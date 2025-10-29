@@ -1,14 +1,11 @@
 ```
-# Logs
+# Dependencies
+node_modules/
+
+# Logs and temp files
 *.log
-
-# Perl-specific
-*.pl~
-
-# Temp files
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -19,7 +16,8 @@
 .vscode/
 .idea/
 
-# OS
-.DS_Store
-Thumbs.db
+# Build artifacts
+dist/
+build/
+*.js.map
 ```
