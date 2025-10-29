@@ -1,8 +1,8 @@
 ```
-# Executables
-find_max
-
 # Temporary files
 *.tmp
-*.txt
+tmp.*
+
+# Backup files
+*backup*
 ```
