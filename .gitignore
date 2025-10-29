@@ -1,15 +1,30 @@
 ```
 # Compiled and build artifacts
+*.rds
+*.RData
 *.o
-*.obj
-*.out
+*.so
+*.dll
+*.dylib
+*.a
+
 # Dependencies
-target/
+.Rprofile
+.Renviron
+.Rhistory
+.Rproj.user/
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
 # Editors
-.vscode/
-.idea/
+.Rproj
+.Rapp.history
+.DS_Store
+Thumbs.db
+
+# R-specific
+.Rbuildignore
 ```
