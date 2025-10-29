@@ -1,10 +1,9 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.mod
-*.smod
-*.pyc
 *.class
 *.exe
 *.dll
@@ -13,14 +12,13 @@
 *.out
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+venv/
+node_modules/
 dist/
 build/
+.mypy_cache/
+.pytest_cache/
 target/
 .gradle/
 
@@ -28,6 +26,7 @@ target/
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
