@@ -1,14 +1,18 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
+*.exe
+*.dll
+*.so
+*.a
 *.obj
 *.out
+obj/
+bin/
 # Dependencies
-.venv/
-venv/
 node_modules/
+venv/
+.venv/
+packages/
 # Logs and temp files
 *.log
 *.tmp
@@ -20,17 +24,7 @@ node_modules/
 # Editors
 .vscode/
 .idea/
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-# Python specific
-*.pyo
-*.pyd
-.Python
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
+__pycache__/
+*.pyc
+*.class
 ```
