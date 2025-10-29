@@ -1,1 +1,42 @@
-Nothing should be ignored in this case, as the added file is a source file (.html) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Erlang/OTP specific ignores
+*.beam
+*.app
+*.appup
+*.rel
+*.script
+*.boot
+ebin/
+deps/
+_build/
+.rebar3/
+erl_crash.dump
+
+# Common ignores
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+```
