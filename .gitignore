@@ -1,4 +1,7 @@
 ```
-# Compiled files
-*.class
+# Generated rules based on file changes
+*.json
+*.js
+
+# Preserve any existing rules here if needed
 ```
