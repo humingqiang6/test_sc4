@@ -1,3 +1,1 @@
-```
-*.xml
-```
+Nothing should be ignored based on the provided file changes. The added file `get-processes.ps1` is a PowerShell script file, which is a source code file and should not be ignored. Since there are no build artifacts, dependencies, or temporary files in the changes, no additional ignore rules are needed.
