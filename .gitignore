@@ -1,9 +1,18 @@
-```
+```rust
 # Compiled and build artifacts
 *.o
 *.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
-*.asm
+target/
+
+# Dependencies
+Cargo.lock
+vendor/
+.cargo/
 
 # Logs and temp files
 *.log
@@ -13,4 +22,15 @@
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Rust-specific
+**/target/
+Cargo.lock
 ```
