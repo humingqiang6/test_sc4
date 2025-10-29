@@ -1,4 +1,23 @@
 ```
-# Docker compose files
-docker-compose-*.yml
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Images (not ignored since they appear to be part of the project)
+# saved_image.jpg
+# test_image.jpg
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
