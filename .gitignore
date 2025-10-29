@@ -1,5 +1,4 @@
-(person_class.rb is a source code file, so no .gitignore rules needed)
-
-```ruby
-
+```
+# Build system
+Makefile_abc123
 ```
