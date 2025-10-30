@@ -1,0 +1,5 @@
+Información de Contacto:
+nombre: Juan Pérez
+email: juan.perez@example.com
+telefono: +1234567890
+direccion: Calle Falsa 123, Ciudad, País
