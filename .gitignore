@@ -1,4 +1,33 @@
 ```
-# Terraform files
-*.tf
+# .NET build artifacts
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.nupkg
+
+# Dependencies
+packages/
+.nuget/
+dotnet-tools/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
