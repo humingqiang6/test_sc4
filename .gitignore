@@ -1,29 +1,9 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# SQL query files (if they follow a pattern like *_query_*.sql or similar)
+*_query_*.sql
+query_*.sql
 
-# Dependencies
-vendor/
-*.mod
-*.sum
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# If these SQL files are auto-generated, otherwise don't ignore them
+# Since these appear to be specific query files, they might be source code
+# If they are generated, add them to ignore, otherwise keep them in version control
 ```
