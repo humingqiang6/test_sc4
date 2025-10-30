@@ -1,0 +1,16 @@
+# Arquivo de configuração gerado pelo Chef
+server_name: <%= @server_name %>
+port: <%= @port %>
+max_connections: <%= @max_connections %>
+debug_mode: <%= @debug_mode %>
+
+# Configurações adicionais
+<% if @ssl_enabled %>
+ssl:
+  enabled: true
+  certificate_path: "/etc/ssl/certs/<%= @server_name %>.crt"
+  key_path: "/etc/ssl/private/<%= @server_name %>.key"
+<% else %>
+ssl:
+  enabled: false
+<% end %>
