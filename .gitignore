@@ -1,31 +1,7 @@
 ```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.dll
-*.so
-*.a
-*.lib
-*.dylib
-*.exe
+# SQL query files (if they are temporary/generated)
+*.sql
 
-# Dependencies
-*.mat
-*.fig
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# MATLAB specific
-*.fig
-*.mat
+# If this is a generated query file, ignore it
+sql_query_*.sql
 ```
