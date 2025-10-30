@@ -1,33 +1,4 @@
-```
-# Configuration and playbook files
-*.yml
-*.yaml
+(random_1380515729.txt appears to be a temporary/random file that should be ignored)
 
-# Ansible specific
-*.retry
-*.log
-
-# Temporary and backup files
-*.tmp
-*~
-.swp
-.swo
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Coverage and test reports
-coverage/
-htmlcov/
-.coverage
-*.coverage
-
-# Logs
-*.log
-
-# OS generated files
-.DS_Store
-Thumbs.db
-```
+# Temporary files
+random_*.txt
