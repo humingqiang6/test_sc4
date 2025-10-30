@@ -1,5 +1,13 @@
+```yaml
+# Configuration and deployment files
+*.yaml
+*.yml
+
+# Keep specific config files if needed, ignore generated ones
+!*.yaml
+!*.yml
 ```
-# PowerShell script backup/swap files
-*.ps1~
-*~
-```
+
+Wait, let me reconsider. The files added are `1d2989994cc41bda.yaml` and `ingress.yaml` - these appear to be configuration files that should likely be version controlled, not ignored. YAML files in general are typically source/config files that should be tracked.
+
+(empty — output nothing)
