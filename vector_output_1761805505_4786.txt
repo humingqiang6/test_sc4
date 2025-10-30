@@ -1,0 +1,6 @@
+Elementos del vector:
+0: Elemento 1
+1: Elemento 2
+2: Elemento 3
+3: Elemento 4
+4: Elemento 5
