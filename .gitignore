@@ -1,25 +1,21 @@
 ```
-# Compiled files
-*.mex*
-*.o
-*.obj
-*.out
-
-# Dependencies
-octave-workspace
-*.mat
+# Compiled and build artifacts
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
