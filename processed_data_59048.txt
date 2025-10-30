@@ -1,0 +1,7 @@
+Value: 16
+Value: 25
+Value: 36
+Value: 49
+Value: 64
+Value: 81
+Value: 100
