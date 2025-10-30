@@ -1,40 +1,15 @@
 ```
 # Compiled and build artifacts
-*.cr
 *.o
 *.obj
 *.out
-
 # Dependencies
-.julia/
-.zig/
-
+__pycache__/
+*.pyc
+# Editors
+*.swp
+*.swo
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution / packaging
-dist/
-build/
-*.tar.gz
-*.zip
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
