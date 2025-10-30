@@ -1,8 +1,15 @@
 ```
 # Compiled and build artifacts
+*.exe
+*.dll
+*.so
 *.o
 *.obj
 *.out
+*.class
+*.pyc
+__pycache__/
+*.obj
 *.exe
 *.dll
 *.so
@@ -12,39 +19,32 @@
 node_modules/
 venv/
 .venv/
-__pycache__/
+.env
+.env.local
+.env.*
+target/
+.gradle/
 .mypy_cache/
 .pytest_cache/
 dist/
 build/
-target/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Compressed files
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Archives
 *.zip
 *.gz
 *.tar
