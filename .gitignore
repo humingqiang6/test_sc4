@@ -1,3 +1,3 @@
-```
-*.sql
-```
+(dados_exemplo.csv and planilha_exemplo.xlsx are data files that should typically be tracked unless they are large generated files, and the .bas file is source code, so no ignores are needed based on the provided files)
+
+(empty — output nothing)
