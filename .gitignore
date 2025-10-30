@@ -1,1 +1,5 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a source code file (GreetingComponent.jsx) without any build artifacts, dependencies, or temporary files.
+```
+# Chef-specific ignores
+.chef/local-mode-cache/
+.chef/knife/
+```
