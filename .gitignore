@@ -1,1 +1,11 @@
-Nothing should be ignored based on the provided file changes. The added file 'uxfzlimmtn.jsx' appears to be a source code file that should be tracked in version control.
+```
+# Temporary files
+*.tmp
+temp_*.txt
+
+# HTML files (if they are build artifacts)
+*.html
+
+# Logs
+*.log
+```
