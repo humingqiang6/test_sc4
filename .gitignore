@@ -1,4 +1,18 @@
 ```
-# CI/CD
-.github/workflows/
+# Generated from file changes
+# Protobuf files - ignore compiled artifacts if any exist
+*.pb.go
+*.pb.js
+*.pb.ts
+*.py
+*.java
+*.cpp
+*.h
+*_pb2.py
+*_pb2_grpc.py
+*.class
+*.jar
+*.war
+*.zip
+*.tar.gz
 ```
