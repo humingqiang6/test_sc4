@@ -1,4 +1,35 @@
 ```
-# PowerShell session files
-*.ps1
+# Compiled and build artifacts
+target/
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+Cargo.lock
+vendor/
+.cargo/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
