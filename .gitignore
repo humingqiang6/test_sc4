@@ -1,8 +1,1 @@
-```
-# Executables
-find_max
-
-# Temporary files
-*.tmp
-*.txt
-```
+Nothing needs to be ignored in this case. The added files are all Python source files (.py) which are legitimate code files that should be tracked in version control. There are no build artifacts, dependency directories, temporary files, or other items that should be ignored.
