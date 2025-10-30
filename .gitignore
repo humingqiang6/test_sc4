@@ -1,13 +1,1 @@
-```
-# Backup and temporary PHP files
-*~
-*.bak
-*.tmp
-
-# PHP-specific
-*.php~
-*.php.bak
-
-# Generated/backup files matching pattern
-*_[a-f0-9]{16}.php
-```
+Nothing should be ignored in this case, as only a Python source file (`mysql_select_ndh724g7.py`) was added, which is a source code file that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
