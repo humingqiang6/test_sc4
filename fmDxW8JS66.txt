@@ -1,0 +1,22 @@
+Word Count Results:
+==================
+a: 1
+administration: 1
+and: 2
+developers: 1
+expressiveness: 1
+flexibility: 1
+for: 2
+is: 2
+its: 1
+language: 1
+love: 1
+many: 1
+perl: 3
+powerful: 1
+processing: 1
+scripting: 1
+system: 1
+text: 1
+used: 1
+widely: 1
