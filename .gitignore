@@ -1,4 +1,42 @@
 ```
-# Data files
-*.json
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.so
+*.a
+*.dll
+*.exe
+*.out
+
+# Dependencies
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Build directories
+build/
+dist/
+target/
 ```
