@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.fs
-```
+Nothing needs to be added to .gitignore for this change list. The added file `function_rfs6xeit.js` is a source code file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files to ignore.
