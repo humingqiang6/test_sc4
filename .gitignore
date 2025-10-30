@@ -1,1 +1,4 @@
-(randomHttpService123.ts is a source file, not a build artifact or dependency, so no .gitignore rules needed)
+```
+# CI/CD
+.github/workflows/
+```
