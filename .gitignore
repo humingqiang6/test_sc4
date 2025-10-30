@@ -1,35 +1,29 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+*.tfvars.json
+.terraform.lock.hcl
 
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
 
@@ -38,15 +32,60 @@ coverage/
 htmlcov/
 .coverage
 
-# Build directories
+# Python (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
 dist/
 build/
+*.egg-info/
+.tox/
+
+# Node (if applicable)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+
+# Java/Gradle (if applicable)
 target/
 .gradle/
+build/
+*.class
+*.jar
+*.war
+*.ear
 
-# Python specific
-.mypy_cache/
-.pytest_cache/
+# Go (if applicable)
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Compiled and binary files
+*.o
+*.obj
+*.a
+*.lib
+*.out
+*.dll
+*.so
+*.dylib
+*.class
+*.jar
+*.war
+*.ear
+*.exe
 
 # Compressed files
 *.zip
