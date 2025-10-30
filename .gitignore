@@ -1,4 +1,4 @@
 ```
-# Configuration files
-serverless-*.yml
+# CI/CD
+.github/
 ```
