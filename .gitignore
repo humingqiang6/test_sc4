@@ -1,17 +1,13 @@
 ```
-# PHP compiled files
-*.php~
+# Configuration files
+*.yml
+*.yaml
 
-# Temporary files
-*.tmp
-*.swp
-
-# Environment
+# Environment and temporary files
 .env
 .env.local
 *.env.*
-
-# Logs
+*.tmp
 *.log
 
 # Editor/IDE files
@@ -19,6 +15,24 @@
 .idea/
 *.swp
 *.swo
+
+# Build artifacts and dependencies (if any)
+dist/
+build/
+target/
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # System files
 .DS_Store
