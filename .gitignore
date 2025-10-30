@@ -1,56 +1,49 @@
 ```
 # Compiled and build artifacts
-*.php~
+*.class
+*.o
+*.obj
+*.out
 
-# Backup and swap files
-*.bak
+# Dependencies
+lib/
+libs/
+target/
+build/
+dist/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# Log files
-*.log
-
-# Temporary files
-*.tmp
-*~
-
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.iml
-*.swp
-*.swo
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Cache directories
+# Package manager
+node_modules/
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-
-# Build and distribution
-dist/
-build/
-*.so
-*.dll
-*.exe
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
+.jvm/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+.cargo/
+zig-cache/
+zig-out/
 ```
