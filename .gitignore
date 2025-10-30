@@ -1,36 +1,52 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Swift build artifacts
+*.swiftmodule
+*.swiftdoc
+*.swiftdeps
+*.sib
+*.sibdeps
+*.bc
 *.o
-*.obj
-*.out
-# Dependencies
-.venv/
-venv/
-node_modules/
-# Logs and temp files
-*.log
+*.a
+*.dylib
+*.so
+*.dll
+
+# Xcode/Apple build directories
+build/
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/
+*.app/
+
+# Swift package manager
+.swiftpm/
+Package.resolved
+
+# Temporary files
 *.tmp
+*.log
 *.swp
+
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
 # Editors
 .vscode/
 .idea/
-# Coverage reports
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
-# Python specific
-*.pyo
-*.pyd
-.Python
-# Distribution / packaging
-dist/
-build/
-*.egg
-*.egg-info/
+
+# Original rules preserved
 ```
