@@ -1,12 +1,18 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.class
+*.o
+*.obj
+*.out
+build/
+target/
 
 # Dependencies
+.gradle/
+node_modules/
 venv/
 .venv/
-node_modules/
+__pycache__/
 
 # Logs and temp files
 *.log
@@ -22,7 +28,18 @@ node_modules/
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+*.pyc
+.mypy_cache/
+.pytest_cache/
+
+# Kotlin/Gradle specific
+*.kotlin_metadata
+*.kotlin_built
+*.kotlin_module
 ```
