@@ -1,0 +1,36 @@
+Sub FillCellsUsingLoop()
+    ' Declare variables
+    Dim i As Integer
+    Dim j As Integer
+    
+    ' Fill cells in a range using nested loops
+    ' Fill A1 to E10 with values
+    For i = 1 To 10 ' Rows
+        For j = 1 To 5 ' Columns (A to E)
+            ' Fill with a combination of row and column numbers
+            Cells(i, j).Value = "Row " & i & " Col " & j
+        Next j
+    Next i
+    
+    ' Alternative example: Fill with numbers
+    For i = 12 To 16 ' Starting at row 12
+        For j = 1 To 5 ' Columns A to E
+            Cells(i, j).Value = (i - 11) * j ' Calculate a value based on position
+        Next j
+    Next i
+    
+    ' Another example: Fill a column with sequential numbers
+    For i = 18 To 27 ' Fill 10 rows in column G
+        Cells(i, 7).Value = i - 17 ' G column (7th column) with numbers 1 to 10
+    Next i
+    
+    ' Example of using a While loop
+    i = 30
+    j = 1 ' Column A
+    While i <= 39
+        Cells(i, j).Value = "While Loop " & (i - 29)
+        i = i + 1
+    Wend
+    
+    MsgBox "Cells have been filled using loops!"
+End Sub
