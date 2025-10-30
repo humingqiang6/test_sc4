@@ -1,1 +1,25 @@
-Nothing to output - the added file 'FVN6S6WlNd64.ts' is a TypeScript source file and should not be ignored.
+```
+# Compiled and build artifacts
+*.ji
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+*.jl.cov
+*.jl.info
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
