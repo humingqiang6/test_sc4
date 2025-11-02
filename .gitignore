@@ -1,47 +1,48 @@
 ```
-# Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
-*.p6c
-*.nqp
-
-# Dependencies
-local/
-lib/
-blib/
-inc/
-*.lock
-
-# Logs and temp files
-*.log
+# Temporary and backup files
 *.tmp
 *.swp
 *.swo
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Coverage and testing
-.coverage
-coverage/
-htmlcov/
+# System files
+.DS_Store
+Thumbs.db
 
-# Distribution files
-*.tar.gz
+# Compressed files
 *.zip
-*.tgz
+*.gz
 *.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
 *.tar.bz2
 *.tar.xz
-*.deb
-*.rpm
+*.tar.zst
 ```
