@@ -1,1 +1,1 @@
-(date-format.pipe.ts is a source file, no build artifacts, dependencies, or temp files in the changes, so output nothing)
+Nothing to output - the change list contains only a Scala source file (.scala) which should not be ignored.
