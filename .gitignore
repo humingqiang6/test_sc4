@@ -1,4 +1,8 @@
 ```
 # Compiled and build artifacts
-*.pp
+*.cr
+
+# Logs and temp files
+*.tmp
+temp_filename.txt
 ```
