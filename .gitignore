@@ -1,4 +1,11 @@
 ```
-# Configuration template files
-chef_config_template_*.rb
+# Compiled and build artifacts
+find_max
+*.o
+*.obj
+*.out
+
+# Temp files
+*.tmp
+random_wdrz1Dcu5N.txt
 ```
