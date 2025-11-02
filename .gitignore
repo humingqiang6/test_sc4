@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file 'user-profile-b4ie4y.component.ts' is a source code file (.ts) which should not be ignored according to the rules.
+```
+# Compiled and build artifacts
+*.r
+```
