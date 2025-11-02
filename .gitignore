@@ -1,4 +1,1 @@
-```
-# GraphQL files - typically source code, not build artifacts
-# No ignores needed for .graphql files as they are source files
-```
+Nothing to output - the added files are source code files (.py) and no build artifacts, dependencies, or temporary files are present in the changes.
