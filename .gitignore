@@ -1,6 +1,11 @@
 ```
 # Dependencies
-node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
 # Environment
 .env
@@ -16,6 +21,8 @@ node_modules/
 .vscode/
 .idea/
 
-# Test files
-*.test.js
+# Build artifacts
+dist/
+build/
+*.egg-info/
 ```
