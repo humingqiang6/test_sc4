@@ -1,13 +1,18 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.class
 *.pyc
 __pycache__/
-*.swp
-*.swo
-*.tmp
+*.o
+*.obj
+dist/
+build/
+target/
+*.class
+*.dll
+*.so
+*.a
+*.exe
+*.out
 
 # Dependencies
 node_modules/
@@ -15,10 +20,23 @@ venv/
 .venv/
 .env
 .env.local
-*.env.*
+.env.*
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
@@ -48,12 +66,4 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Editors
-.vscode/
-.idea/
 ```
