@@ -1,1 +1,8 @@
-Nothing to output - the added file 'HelloScala.scala' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.ali
+*.adb
+parallel_message_task
+parallel_task_*.adb
+```
