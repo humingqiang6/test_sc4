@@ -1,1 +1,9 @@
-Nothing to output - the added file 'WelcomeMessage.jsx' is a source code file and should not be ignored.
+```
+# Kubernetes/OpenShift config
+*.yaml
+*.yml
+
+# If this is a Kubernetes project, you might want to ignore these common files
+.kube/
+config
+```
