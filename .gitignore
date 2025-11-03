@@ -1,4 +1,13 @@
 ```
-# GraphQL files - assuming these are source files, not generated
-# No ignores needed as these appear to be source GraphQL files
+# Shell script backup/swap files
+*.sh.swp
+*.sh.swo
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
 ```
