@@ -1,27 +1,4 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Environment
-.venv/
-venv/
-env/
-.ENV
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.temp
-*~
-.swp
-.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# GraphQL files - assuming these are source files, not generated
+# No ignores needed as these appear to be source GraphQL files
 ```
