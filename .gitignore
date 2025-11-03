@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided changes. The added file `model_rcpr4837.py` is a Python source file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.fs
+```
