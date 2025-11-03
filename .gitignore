@@ -1,5 +1,65 @@
 ```
-# R plots and generated images
-Rplots.pdf
-*.png
+# Julia-specific ignores
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dll
+*.jl.dylib
+*.jl.lib
+*.jl.obj
+*.jl.pyc
+*.jl.class
+*.jl.exe
+*.jl.a
+*.jl.out
+
+# Build artifacts
+build/
+dist/
+target/
+__pycache__/
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+*.obj
+*.o
+*.out
+*.exe
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.log
+*.pyc
+*.class
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Cache directories
+.mypy_cache/
+.pytest_cache/
+.gradle/
+julia-*/
+zig*/
 ```
