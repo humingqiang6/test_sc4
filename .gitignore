@@ -1,4 +1,1 @@
-```
-# Compiled files
-*.class
-```
+Nothing to output - the added file 'GreetingComponent.jsx' is a source code file and should not be ignored. The change list contains only a source file and no build artifacts, dependencies, or temp files that would require gitignore rules.
