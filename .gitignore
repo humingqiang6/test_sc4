@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided changes. The added file 'vbzucxxwdg.py' is a source code file and should not be ignored.
+```
+# User data files
+user_data/
+```
