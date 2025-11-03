@@ -1,4 +1,1 @@
-```
-# Configuration template files
-chef_config_template_*.rb
-```
+Nothing needs to be added to .gitignore for this change list. The added file `find_email.pl` is a Perl source code file that should be tracked in version control.
