@@ -1,1 +1,24 @@
-Nothing to output - the added files are Julia source code files (.jl) which should not be ignored.
+```
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*~
+.#*
+```
