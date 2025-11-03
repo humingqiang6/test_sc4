@@ -1,16 +1,17 @@
 ```
-# Docker build artifacts
-Dockerfile_*.tar
-*.tar
-*.gz
-*.zip
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Temporary files
-*.tmp
-*.temp
+# Dependencies
+.venv/
+venv/
+node_modules/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -20,50 +21,23 @@ Dockerfile_*.tar
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyo
+*.pyd
+*.so
+*.egg-info/
 dist/
 build/
-target/
-.gradle/
+*.egg
+*.whl
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
-*.tar
-*.gz
-*.zip
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
