@@ -1,3 +1,1 @@
-```
-*.tex
-```
+Nothing should be ignored based on the provided file changes. The added file '6a5G44jW4a.jl' is a Julia source code file, which should not be ignored.
