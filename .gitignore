@@ -1,26 +1,34 @@
 ```
 # Compiled and build artifacts
-*.ji
+*.swiftmodule
+*.swiftdoc
 *.o
 *.obj
-*.out
+build/
+DerivedData/
 
 # Dependencies
-.julia/
-*.julia/
-julia-*/
+Packages/
+.swift/
+.swift-version
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
