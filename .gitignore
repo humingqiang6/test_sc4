@@ -1,4 +1,50 @@
 ```
-# Generated from Thrift files
-*.thrift~
+# Compiled and build artifacts
+*.cmi
+*.cmo
+*.cma
+*.cmxa
+*.cmxs
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# OCaml specific
+*.annot
+*.cmt
+*.cmti
+*.merlin
+_dbuild/
+*.native
+*.byte
+
+# Dependencies
+.opam/
+.dune/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage and testing
+_coverage/
+*.coverage
+htmlcov/
 ```
