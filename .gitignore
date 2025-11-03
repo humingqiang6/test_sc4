@@ -1,8 +1,56 @@
 ```
-# Nim build artifacts
-*.nim.cfg
-*.nimble
-*.nims
-nimcache/
-.nimble/
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+*.jar
+target/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific (if applicable)
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+target/
+.DS_Store
+!src/main/java/**
+!src/test/java/**
 ```
