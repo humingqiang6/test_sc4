@@ -1,7 +1,1 @@
-```
-*.tmp
-*.swp
-*.log
-.DS_Store
-Thumbs.db
-```
+Nothing should be ignored based on the provided file changes. The added file 'htC0lNDw2S.kt' is a source code file (.kt extension indicates Kotlin) and there are no build artifacts, dependencies, or temporary files in the changes list.
