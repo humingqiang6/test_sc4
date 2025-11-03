@@ -1,4 +1,18 @@
 ```
-# Configuration files
-*.hcl
+# SQL query files (if they are generated/temporary)
+*.sql
+
+# If the SQL file is temporary/intermediate, you might want to ignore it
+# But since it's likely a source file, keeping it in version control is usually preferred
+# Only ignore if it's clearly a generated/temporary file
+
+# If there are other SQL-related temporary files, you can add:
+# *.tmp.sql
+# *.temp.sql
 ```
+
+Wait, let me reconsider. The file `insert_users_query_7294.sql` appears to be a SQL source file, not a build artifact or temporary file. Following rule #7 (never ignore source code unless clearly generated or sensitive), this should not be ignored.
+
+Since the only file added is a source file (.sql), no changes to .gitignore are needed, and the current .gitignore is empty, the output should be empty.
+
+(empty - output nothing)
