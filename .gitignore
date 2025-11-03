@@ -1,19 +1,10 @@
 ```
-# Compiled and build artifacts
-*.dart.js
-*.js
-*.map
-build/
-*.o
-*.obj
-*.out
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Dependencies
-.pub/
-.dart_tool/
-packages/
-
-# Logs and temp files
+# Logs and temporary files
 *.log
 *.tmp
 *.swp
@@ -21,18 +12,26 @@ packages/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Environment
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
 .env
-.env.local
-*.env.*
+pyvenv.cfg
+pip-log.txt
+pip-delete-this-directory.txt
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Build artifacts
+build/
+dist/
+*.egg
+*.egg-info/
+MANIFEST
 
 # System files
 .DS_Store
