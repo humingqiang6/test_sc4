@@ -1,7 +1,1 @@
-```
-# SQL query files (if they are temporary/generated)
-*.sql
-
-# If this is a generated query file, ignore it
-sql_query_*.sql
-```
+Nothing should be ignored since the added file 'oPv3ORueeR.f90' is a source code file (.f90 extension indicates Fortran 90 source code), and there are no build artifacts, dependencies, or temporary files in the changes.
