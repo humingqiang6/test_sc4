@@ -1,17 +1,1 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Temporary and cache files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# JSON files that might be temporary/config
-*.json
-```
+Nothing should be ignored based on the provided file changes. The added file `click_counter_abc123.vue` is a source code file that should be tracked in version control.
