@@ -1,26 +1,23 @@
 ```
-# Zig installation directories
-zig-install/
-zig-linux-x86_64-0.13.0/
-
-# Common build artifacts
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
 *.out
-
-# Dependency directories
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-target/
-.gradle/
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.dvi
+*.ps
+*.pdf
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.auxlock
 
 # Editor/IDE files
 .vscode/
@@ -32,39 +29,12 @@ target/
 # System files
 .DS_Store
 Thumbs.db
-.env
-.env.local
-*.env.*
 
 # Logs
 *.log
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Environment files
+.env
+.env.local
+*.env.*
 ```
