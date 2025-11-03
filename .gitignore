@@ -1,1 +1,31 @@
-(randomMergeFunction_02931f9ea50c6917.hs is a source file, so nothing should be ignored)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+
+# Dependencies
+*.lib
+*.a
+*.so
+*.dll
+*.exe
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+```
