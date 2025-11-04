@@ -2,30 +2,29 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.ali
-
-# Dependencies
-*.lib
-*.a
-*.so
-*.dll
-*.exe
+*.out
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# System files
+# Backup and swap files
+*~
+*.bak
+*.swp
+*.swo
+
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
