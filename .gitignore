@@ -1,18 +1,31 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Temporary and generated files
-*.tmp
-*.swp
-*.log
+# Editors
+.vscode/
+.idea/
 
-# JSON files that might be temporary
-*.json
-
-# System files
-.DS_Store
-Thumbs.db
+# Distribution and build directories
+dist/
+build/
+target/
 ```
