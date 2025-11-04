@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package status;
+
+// 定义状态码枚举
+enum StatusCode {
+  // 成功状态
+  OK = 0;                    // 操作成功
+  
+  // 客户端错误
+  INVALID_ARGUMENT = 1;      // 无效参数
+  UNAUTHENTICATED = 2;       // 未认证
+  PERMISSION_DENIED = 3;     // 权限不足
+  NOT_FOUND = 4;             // 资源未找到
+  ALREADY_EXISTS = 5;        // 资源已存在
+  FAILED_PRECONDITION = 6;   // 前置条件失败
+  OUT_OF_RANGE = 7;          // 超出范围
+  UNIMPLEMENTED = 8;         // 未实现
+  INTERNAL_ERROR = 9;        // 内部错误
+  UNAVAILABLE = 10;          // 服务不可用
+  DATA_LOSS = 11;            // 数据丢失
+}
