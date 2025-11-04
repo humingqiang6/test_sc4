@@ -1,5 +1,1 @@
-```
-# Zig build artifacts and dependencies
-zig-*/
-```
-zig.tar.xz
+Nothing needs to be added to .gitignore for this change list. The file 'ancestor_relations.pl' is a source code file (Prolog file) that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the changes that would require ignoring.
