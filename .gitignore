@@ -1,1 +1,37 @@
-Nothing needs to be added to .gitignore for this change list. The added file `function_rfs6xeit.js` is a source code file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files to ignore.
+```
+# Executables
+multiplication_table
+table_*.nim
+
+# Nim build artifacts
+*.nim.c
+*.nim.cpp
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Nim cache and build directories
+nimcache/
+.nimcache/
+nimcache-*/
+dist/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
+```
