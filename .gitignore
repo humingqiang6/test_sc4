@@ -1,42 +1,14 @@
 ```
-# Erlang/OTP specific ignores
-*.beam
-*.app
-*.appup
-*.rel
-*.script
-*.boot
-ebin/
-deps/
-_build/
-.rebar3/
-erl_crash.dump
+# Executables and binaries
+hello
+*.o
+*.obj
+*.out
 
-# Common ignores
-*.log
+# Temp files
 *.tmp
 *.swp
-.DS_Store
-Thumbs.db
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+# Logs
+*.log
 ```
