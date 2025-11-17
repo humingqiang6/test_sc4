@@ -1,54 +1,13 @@
-```
-# Gradle
-.gradle/
-build/
-.libs/
-
-# Dependencies
-node_modules/
-vendor/
+```bash
+# Temporary shell scripts
+*.sh~
 
 # Logs and temp files
-*.log
 *.tmp
-*.swp
+*.log
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Archives
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Backup files
+*~
+*.bak
+*.backup
 ```
