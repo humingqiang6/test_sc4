@@ -1,1 +1,30 @@
-Nothing to output - the change list contains only a source file (.sol) which should not be ignored.
+```
+# SQL-related temporary files
+*.sql.bak
+*.sql~
+
+# Environment-specific files
+.env
+.env.local
+.env.*
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Build artifacts (if any SQL build process creates these)
+dist/
+build/
+target/
+
+# Dependencies (if any SQL project dependencies)
+node_modules/
+venv/
+.venv/
+```
