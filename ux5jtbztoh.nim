@@ -1,0 +1,38 @@
+import random
+import strutils
+randomize()
+
+proc generateRandomFilename(): string =
+  ## Генерирует случайное имя файла с расширением .nim
+  let chars = "abcdefghijklmnopqrstuvwxyz0123456789"
+  var myResult = ""
+  for _ in 1..10:
+    myResult.add(chars[rand(chars.high)])
+  return myResult & ".nim"
+
+proc printMultiplicationTable(n: int = 9) =
+  ## Выводит таблицу умножения от 1 до n
+  echo "Таблица умножения:"
+  echo ""
+  
+  # Вывод заголовка
+  stdout.write "    "
+  for i in 1..n:
+    stdout.write align($i, 4)
+  echo ""
+  
+  # Вывод разделителя
+  stdout.write "    "
+  for _ in 1..n:
+    stdout.write "----"
+  echo ""
+  
+  # Вывод строк таблицы
+  for i in 1..n:
+    stdout.write align($i, 3) & "|"
+    for j in 1..n:
+      stdout.write align($((i * j)), 4)
+    echo ""
+
+# Основная программа
+printMultiplicationTable(9)
