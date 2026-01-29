@@ -1,52 +1,47 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
+```r
+# R-specific ignores
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+*.RData
+*.Rds
+*.rds
+*.Rda
+*.rda
+*.Rdump
+*.rdump
+*.Rout.save
+*.Rout.fail
+*.Rout
+*.Rapp.history
+*.Rprofile
+*.Renviron
+*.Rbuildignore
+*.Rinstignore
+*.Rlibs
 *.so
+*.dll
+*.dylib
+*.o
 *.a
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Compressed files
-*.zip
-*.gz
+*.tar.gz
 *.tar
-*.tgz
+*.zip
+*.tar.xz
+*.tar.bz2
+*.tar.gz
+*.tar.Z
+*.tar.zst
+*.tar.lz4
+*.tar.lzh
+*.tar.cab
+*.tar.arj
+*.tar.rpm
+*.tar.deb
+*.gz
 *.bz2
 *.xz
-*.7z
-*.rar
 *.zst
 *.lz4
 *.lzh
@@ -57,8 +52,25 @@ Thumbs.db
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+
+# Dependencies
+renv/
+packrat/
+library/
+
+# Output files
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.eps
+*.ps
+*.tiff
+*.bmp
+*.gif
+
+# System files
+.DS_Store
+Thumbs.db
 ```
