@@ -1,13 +1,3 @@
 ```
-# Backup and temporary PHP files
-*~
-*.bak
-*.tmp
-
-# PHP-specific
-*.php~
-*.php.bak
-
-# Generated/backup files matching pattern
-*_[a-f0-9]{16}.php
+# Generated from file changes
 ```
