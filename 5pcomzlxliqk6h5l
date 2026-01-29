@@ -1,0 +1,19 @@
+name 'random_package'
+maintainer 'Chef User'
+maintainer_email 'chef@example.com'
+license 'MIT'
+description 'Installs a random package'
+version '0.1.0'
+
+depends 'apt', '~> 3.0'
+
+default_version 'latest'
+
+recipe 'default', 'Install a random package'
+
+package_name = 'htop'
+
+package 'Install package' do
+  package_name package_name
+  action :install
+end
