@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list. The file 'ancestor_relations.pl' is a source code file (Prolog file) that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the changes that would require ignoring.
+Nothing needs to be added to .gitignore since only a Python source file (`qjgeemhw.py`) was added, which is source code that should be tracked in version control.
