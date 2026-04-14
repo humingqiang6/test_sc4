@@ -1,25 +1,28 @@
-```cpp
-# Compiled files
+```
+# Machine learning model files
+*.ml
+
+# Compiled and binary files
+*.pyc
+*.class
 *.o
-*.obj
 *.exe
 *.dll
 *.so
 *.a
+*.obj
 *.out
-
-# Build directories
-build/
-dist/
-target/
 
 # Dependencies
 node_modules/
 venv/
 .venv/
 __pycache__/
+dist/
+build/
 .mypy_cache/
 .pytest_cache/
+target/
 .gradle/
 
 # Editor/IDE files
@@ -36,10 +39,8 @@ Thumbs.db
 .env.local
 *.env.*
 
-# Logs
+# Logs and coverage
 *.log
-
-# Coverage
 coverage/
 htmlcov/
 .coverage
