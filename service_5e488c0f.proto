@@ -1,0 +1,57 @@
+syntax = "proto3";
+
+package userservice;
+
+// Definição do serviço gRPC
+service UserService {
+  // RPC para obter um usuário pelo ID
+  rpc GetUser(UserRequest) returns (UserResponse);
+  
+  // RPC para listar todos os usuários
+  rpc ListUsers(ListUsersRequest) returns (ListUsersResponse);
+  
+  // RPC para criar um novo usuário (streaming do cliente para servidor)
+  rpc CreateUser(stream User) returns (UserResponse);
+  
+  // RPC para atualizar usuários em tempo real (bidirecional)
+  rpc UpdateUserStream(stream User) returns (stream User);
+}
+
+// Mensagem de solicitação para obter um usuário
+message UserRequest {
+  int32 user_id = 1;
+}
+
+// Mensagem de resposta contendo dados do usuário
+message UserResponse {
+  User user = 1;
+  bool found = 2;
+}
+
+// Mensagem para listagem de usuários
+message ListUsersRequest {
+  int32 page = 1;
+  int32 page_size = 2;
+}
+
+message ListUsersResponse {
+  repeated User users = 1;
+  int32 total_count = 2;
+}
+
+// Definição da mensagem User
+message User {
+  int32 id = 1;
+  string name = 2;
+  string email = 3;
+  UserRole role = 4;
+  bool active = 5;
+}
+
+// Enum para definir papéis de usuário
+enum UserRole {
+  USER_ROLE_UNSPECIFIED = 0;
+  USER_ROLE_ADMIN = 1;
+  USER_ROLE_MEMBER = 2;
+  USER_ROLE_GUEST = 3;
+}
