@@ -1,1 +1,58 @@
-Nothing needs to be added to .gitignore since the only change is adding a Julia source file (.jl) which is a source code file and should not be ignored.
+# Compiled and binary files
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sbb
+*.bc
+*.o
+*.obj
+*.out
+
+# Dependencies
+Packages/
+.build/
+DerivedData/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+build/
+dist/
+target/
+.release/
+
+# Cache
+.cache/
+.Python/
+.swiftlint.yml.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+.Trashes
+.AppleDouble
+.LSOverride
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.#*
+%*%
