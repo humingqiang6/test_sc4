@@ -1,3 +1,11 @@
 ```
-*.tex
+# PHP compiled files
+*.php~
+
+# Temporary files
+*.tmp
+*.swp
+
+# Logs
+*.log
 ```
